@@ -1,0 +1,6 @@
+# External runtime dependencies for uv/ASGI demo.
+fastapi>=0.95.0
+uvicorn[standard]>=0.21.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+# Add real model client libraries here if you wire up real foundation models.
